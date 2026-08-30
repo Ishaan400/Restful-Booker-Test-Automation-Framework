@@ -219,8 +219,4 @@ test('booking list has no accessibility violations', async ({
 
 Every API response is validated against a TypeScript-defined schema. If the API returns an unexpected shape, the test fails with a descriptive diff rather than a cryptic downstream error.
 
----
 
-## License
-
-MIT
